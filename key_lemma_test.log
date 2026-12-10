@@ -1,0 +1,17 @@
+Part 1: key lemma K(p), imaginary case (p = 3 mod 4)
+  p= 7  form x^2+xy+2y^2  s<= 30:  coprime reps of s^p tested = 38, failures = 0, first failure = None
+  p=11  form x^2+xy+3y^2  s<= 9:  coprime reps of s^p tested = 14, failures = 0, first failure = None
+  p=19  form x^2+xy+5y^2  s<= 5:  coprime reps of s^p tested = 6, failures = 0, first failure = None
+  p=23  form x^2+xy+6y^2  s<= 4:  coprime reps of s^p tested = 2, failures = 0, first failure = None
+  p= 3  form x^2+xy+1y^2: failures without a unit condition = 220, smallest = (1, 0, -1)
+        with the condition 3 | y: failures = 0
+Part 1b: real case (p = 1 mod 4), condition p | y; search |y| <= bound
+  p= 5  form x^2+xy-1y^2: tested = 30, not found among p-th powers of small pairs = 0 
+  p=13  form x^2+xy-3y^2: tested = 2, not found among p-th powers of small pairs = 0 
+  p=17  form x^2+xy-4y^2: tested = 2, not found among p-th powers of small pairs = 0 
+Part 2: Phi_p(x,y) = (x^p + y^p)/(x+y) as a norm N(A,B); is B a function of x+y alone?
+  p= 3: B at four points with x+y=6: [5, 4, 3, 2]  -> depends only on x+y: False;  xy | B at all four: False
+  p= 5: B at four points with x+y=10: [9, 16, 21, 24]  -> depends only on x+y: False;  xy | B at all four: True
+  p= 7: B at four points with x+y=14: [-156, -240, -264, -240]  -> depends only on x+y: False;  xy | B at all four: True
+  p=11: B at four points with x+y=22: [-194460, -319680, -389424, -415296]  -> depends only on x+y: False;  xy | B at all four: True
+  p=13: B at four points with x+y=26: [9781275, 16036608, 19643127, 21318528]  -> depends only on x+y: False;  xy | B at all four: True

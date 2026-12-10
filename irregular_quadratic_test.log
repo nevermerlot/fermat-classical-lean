@@ -1,0 +1,13 @@
+p=23: Q(sqrt(-23)), form x^2+xy+6y^2, reduced forms of disc -23: [(1, 1, 6), (2, -1, 3), (2, 1, 3)]  => class number h = 3
+   2 is NOT represented by the principal form: reps = []
+   coprime pairs of norm 2^3 = 8: [(-2, 1), (-1, -1), (1, 1), (2, -1)]
+   => the lemma with exponent 3 FAILS for this form: e.g. (x,y) = (-2, 1) has norm 2^3 but is not the 3-th power of a pair (no pair has norm 2).
+   the lemma with exponent p = 23: a counterexample would need a pair of norm s^23 generating the 23-th power of a non-principal ideal; since gcd(23,3) = 1 such an ideal power is never principal, so none exists (class-group argument, not a search).
+p=59: Q(sqrt(-59)), form x^2+xy+15y^2, reduced forms of disc -59: [(1, 1, 15), (3, -1, 5), (3, 1, 5)]  => class number h = 3
+   3 is NOT represented by the principal form: reps = []
+   coprime pairs of norm 3^3 = 27: [(-4, 1), (-3, -1), (3, 1), (4, -1)]
+   => the lemma with exponent 3 FAILS for this form: e.g. (x,y) = (-4, 1) has norm 3^3 but is not the 3-th power of a pair (no pair has norm 3).
+   the lemma with exponent p = 59: a counterexample would need a pair of norm s^59 generating the 59-th power of a non-principal ideal; since gcd(59,3) = 1 such an ideal power is never principal, so none exists (class-group argument, not a search).
+p=67: Q(sqrt(-67)), form x^2+xy+17y^2, reduced forms of disc -67: [(1, 1, 17)]  => class number h = 1
+   h = 1: every ideal is principal; no non-principal ideal exists to test against. K(67) holds by unique factorisation.
+p=37: Q(sqrt(37)), form x^2+xy-9y^2: class number 1 (standard table value; NOT recomputed here).

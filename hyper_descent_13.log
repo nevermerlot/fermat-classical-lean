@@ -1,0 +1,16 @@
+p = 13, genus 6;  theta is a root of h: 1
+signature [1, 6]   class group []
+number of factors of h over Q_2: 1, over Q_p: 1
+generators of L(S,2): 9   class number 1
+local image at 2 from points: rank 2 of 6
+local image at p from points: rank 0 of 0
+after degree 2: rank 4
+after degree 3: rank 6
+after degree 4: rank 6
+after degree 5: rank 6 of 6
+consistency: 300 further divisors keep the rank at 6 (ok)
+square-norm classes: 64;  Selmer group: 2 element(s), dimension 1  (VALID BOUND)
+gcd of #J(F_l), l < 60 good: 13
+RESULT p = 13: inconclusive
+bnfcertify: 1
+? 

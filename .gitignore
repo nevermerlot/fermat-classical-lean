@@ -1,0 +1,13 @@
+# Lake build output
+.lake/
+lean/.lake/
+
+# Raw Lean output of the import audits (regenerate with `lake env lean`)
+audit*_raw.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Large intermediate output of germain.py
+germain_*.json

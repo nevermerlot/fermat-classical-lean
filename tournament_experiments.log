@@ -1,0 +1,28 @@
+E1: solutions of C_p(x,y) == 0 mod p with p not dividing x*y*(x+y)  (projective count, y = 1)
+  p=5: x in []  -> criterion EMPTY: Case I follows mod p^2
+  p=7: x in [2, 4]  -> criterion satisfiable: method gives nothing for Case I
+  p=11: x in []  -> criterion EMPTY: Case I follows mod p^2
+E2(i): Case-I solutions of x^p + y^p == z^p (mod p^2), p not dividing xyz (count with z = 1)
+  p=5: p-th power residues mod p^2: 4; pairs (u,v) of them with u+v == 1: 0
+  p=7: p-th power residues mod p^2: 6; pairs (u,v) of them with u+v == 1: 2
+  p=11: p-th power residues mod p^2: 10; pairs (u,v) of them with u+v == 1: 0
+E2(ii): all auxiliary primes q = 2kp+1 with q < 200000 (both Germain conditions, brute force)
+  p=5: 4 auxiliary primes; largest = 101;  list = [11, 41, 71, 101]
+  p=7: 4 auxiliary primes; largest = 491;  list = [29, 71, 113, 491]
+  p=11: 4 auxiliary primes; largest = 1409;  list = [23, 89, 947, 1409]
+E2(iii): modulus q^2 versus q for the first auxiliary prime (does the prime power add anything?)
+  p=5, q=11: consecutive nonzero p-th power residues mod q: 0 (aux prime); mod q^2: 0
+  p=7, q=29: consecutive nonzero p-th power residues mod q: 0 (aux prime); mod q^2: 0
+  p=11, q=23: consecutive nonzero p-th power residues mod q: 0 (aux prime); mod q^2: 0
+E3: relaxed equation Phi_p(x,y) = p^e * s^p, gcd(x,y) = 1, 0 < |y| <= x <= B
+  p=5, B=4000: solutions with |s| > 1: []  (count 0)
+  p=7, B=3000: solutions with |s| > 1: []  (count 0)
+  p=11, B=2000: solutions with |s| > 1: []  (count 0)
+  p=5: solutions with s = 1 (x < 60): [(1, 1)]
+  p=7: solutions with s = 1 (x < 60): [(1, 1)]
+  p=11: solutions with s = 1 (x < 60): [(1, 1)]
+E4: Legendre-conic symbol conditions on solutions of x^p + y^p = C z^p
+  p=5: 12 solutions of x^p+y^p = C z^p with z > 1 found; Jacobi(-xy | odd part of z) = 1 in 12 of them; smallest C: [68101, 88981, 132661, 202981, 305701, 448501]
+  p=7: 0 solutions of x^p+y^p = C z^p with z > 1 found; Jacobi(-xy | odd part of z) = 1 in 0 of them; smallest C: []
+  p=11: 0 solutions of x^p+y^p = C z^p with z > 1 found; Jacobi(-xy | odd part of z) = 1 in 0 of them; smallest C: []
+  trivial solution of x^p + y^p = 2 z^p is (1,1,1): every symbol condition holds vacuously (z = 1).

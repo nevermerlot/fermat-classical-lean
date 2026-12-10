@@ -1,0 +1,83 @@
+p=11: 15611 coprime pairs with |y| <= x <= 160; 56 primes q = 1 mod 11 below 4000; 58 families
+overall: residues 7346, non-residues 69370, residue rate 0.0958 (chance 1/p = 0.0909)
+cells with >= 30 samples: 3080
+cells with ZERO residues (candidate obstruction patterns): 17
+   Q4(x,y)      class ('mod p', (9, 3)): 49 samples, 0 residues; chance of that if random = 9.37e-03; expected by chance among 3080 cells = 2.89e+01
+   Q7(x,y)      class ('x/y mod p', 7): 45 samples, 0 residues; chance of that if random = 1.37e-02; expected by chance among 3080 cells = 4.23e+01
+   4x-1y        class ('mod p', (6, 1)): 43 samples, 0 residues; chance of that if random = 1.66e-02; expected by chance among 3080 cells = 5.11e+01
+   5x-2y        class ('mod4', (2, 1)): 43 samples, 0 residues; chance of that if random = 1.66e-02; expected by chance among 3080 cells = 5.11e+01
+   5x+1y        class ('mod p', (8, 5)): 40 samples, 0 residues; chance of that if random = 2.21e-02; expected by chance among 3080 cells = 6.81e+01
+   Q2(x,-y)     class ('mod p', (10, 9)): 39 samples, 0 residues; chance of that if random = 2.43e-02; expected by chance among 3080 cells = 7.49e+01
+   Q2(x,y)      class ('mod p', (9, 3)): 39 samples, 0 residues; chance of that if random = 2.43e-02; expected by chance among 3080 cells = 7.49e+01
+   Q2(x,y)      class ('mod p', (10, 2)): 39 samples, 0 residues; chance of that if random = 2.43e-02; expected by chance among 3080 cells = 7.49e+01
+   1x+2y        class ('x/y mod p', 'inf'): 37 samples, 0 residues; chance of that if random = 2.94e-02; expected by chance among 3080 cells = 9.06e+01
+   Q6(x,-y)     class ('mod p', (10, 7)): 35 samples, 0 residues; chance of that if random = 3.56e-02; expected by chance among 3080 cells = 1.10e+02
+   Q6(x,y)      class ('mod p', (10, 4)): 35 samples, 0 residues; chance of that if random = 3.56e-02; expected by chance among 3080 cells = 1.10e+02
+   3x+2y        class ('mod p', (10, 2)): 33 samples, 0 residues; chance of that if random = 4.31e-02; expected by chance among 3080 cells = 1.33e+02
+   5x-4y        class ('mod p', (2, 5)): 33 samples, 0 residues; chance of that if random = 4.31e-02; expected by chance among 3080 cells = 1.33e+02
+   2x+1y        class ('mod4', (3, 0)): 32 samples, 0 residues; chance of that if random = 4.74e-02; expected by chance among 3080 cells = 1.46e+02
+   Q6(x,-y)     class ('mod p', (4, 2)): 31 samples, 0 residues; chance of that if random = 5.21e-02; expected by chance among 3080 cells = 1.60e+02
+   Q8(x,-y)     class ('mod p', (4, 2)): 31 samples, 0 residues; chance of that if random = 5.21e-02; expected by chance among 3080 cells = 1.60e+02
+   3x-5y        class ('mod p', (0, 2)): 30 samples, 0 residues; chance of that if random = 5.73e-02; expected by chance among 3080 cells = 1.77e+02
+cells with ZERO non-residues (C always a residue): 0
+near-misses (1-2 residues, strongly below chance): 1
+   Q2(x,y)      class ('x/y mod p', 0): 100 samples, 1 residue(s); first residue at (x, y, q) = (132, -43, 89)
+per-family residue rate (class all), families with >= 200 samples:
+   Q2(x,y)         101/  1106 = 0.091
+   Q2(x,-y)        152/  1162 = 0.131
+   Q3(x,y)         128/  1274 = 0.100
+   Q3(x,-y)        128/  1274 = 0.100
+   Q4(x,y)         195/  2062 = 0.095
+   Q4(x,-y)        246/  2118 = 0.116
+   Q5(x,y)          68/   649 = 0.105
+   Q5(x,-y)         68/   649 = 0.105
+   Q6(x,y)         357/  3654 = 0.098
+   Q6(x,-y)        408/  3710 = 0.110
+   Q7(x,y)          52/   558 = 0.093
+   Q7(x,-y)         50/   558 = 0.090
+   Q8(x,y)         318/  3344 = 0.095
+   Q8(x,-y)        369/  3400 = 0.109
+   Q9(x,y)         229/  2298 = 0.100
+   Q9(x,-y)        227/  2298 = 0.099
+   1x-5y            48/   517 = 0.093
+   1x-4y           118/  1328 = 0.089
+   1x-3y           109/  1054 = 0.103
+   1x-2y           105/  1221 = 0.086
+   1x+2y            39/   404 = 0.097
+   1x+3y            60/   624 = 0.096
+   1x+4y            51/   520 = 0.098
+   1x+5y           122/  1399 = 0.087
+   2x-5y            71/   768 = 0.092
+   2x-3y           124/  1343 = 0.092
+   2x-1y           120/  1335 = 0.090
+   2x+1y            44/   490 = 0.090
+   2x+3y            58/   649 = 0.089
+   2x+5y           135/  1423 = 0.095
+   3x-5y            65/   788 = 0.082
+   3x-4y           133/  1408 = 0.094
+   3x-2y           140/  1432 = 0.098
+   3x-1y           116/  1236 = 0.094
+   3x+1y            70/   814 = 0.086
+   3x+2y            60/   721 = 0.083
+   3x+4y            82/   777 = 0.106
+   3x+5y            99/  1218 = 0.081
+   4x-5y            89/   837 = 0.106
+   4x-3y           119/  1473 = 0.081
+   4x-1y           132/  1480 = 0.089
+   4x+1y            69/   678 = 0.102
+   4x+3y            83/   850 = 0.098
+   4x+5y           140/  1494 = 0.094
+   5x-4y            70/   892 = 0.078
+   5x-3y            79/   925 = 0.085
+   5x-2y            71/   935 = 0.076
+   5x-1y            61/   713 = 0.086
+   5x+1y           138/  1600 = 0.086
+   5x+2y           142/  1590 = 0.089
+   5x+3y           113/  1351 = 0.084
+   5x+4y           133/  1549 = 0.086
+   x^2+y^2          94/   956 = 0.098
+   x^2-2y^2        153/  1615 = 0.095
+   x^2+2y^2        139/  1522 = 0.091
+   x^2+3y^2        102/  1023 = 0.100
+   x^2-p y^2        86/   946 = 0.091
+   x^2+p y^2       268/  2704 = 0.099

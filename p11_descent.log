@@ -1,0 +1,33 @@
+theta is a root of h: 1
+signature [1, 5]   field disc [-1, 1; 2, 10; 11, 11]   class group []
+factor degrees of h over Q_2:  [11]
+factor degrees of h over Q_11: [11]
+primes above 2: [[11, 1]]   above 11: [[11, 1]]
+number of generators of L(S,2): 8   (class number 1)
+length of local class vectors: at 2: 13 (want 2 + 11 = 13),  at 11: 2 (want 2)
+  p = 2: local image rank found from points of C(Q_p): 2 (expected 5)
+  p = 11: local image rank found from points of C(Q_p): 0 (expected 0)
+elements with square norm: 32;  also locally in the image at 11: 32;  also at 2: 1
+Selmer dimension at most 0
+  #J(F_3) = 220   running gcd 220
+  #J(F_5) = 3036   running gcd 44
+  #J(F_7) = 16808   running gcd 44
+  #J(F_13) = 371294   running gcd 22
+  #J(F_17) = 1419858   running gcd 22
+  #J(F_19) = 2476100   running gcd 22
+  #J(F_23) = 2724557   running gcd 11
+  #J(F_29) = 20511150   running gcd 11
+  #J(F_31) = 28618612   running gcd 11
+  #J(F_37) = 69360016   running gcd 11
+  #J(F_41) = 115856202   running gcd 11
+  #J(F_43) = 164916224   running gcd 11
+  #J(F_47) = 229346700   running gcd 11
+bnfcertify: 1
+   new class from u = x^2 - 56*x - 224   rank now 3
+   new class from u = x^2 - 112*x - 16   rank now 4
+after quadratics: rank 4  (tested 3416, locally solvable 2699)
+   new class from u = x^3 - 28*x^2 - 160*x + 112   rank now 5
+after cubics: rank 5  (tested 17278, locally solvable 8075)
+all classes found lie in a space of dimension 5 (the local image has dimension 5)
+Selmer group: 1 element(s), dimension 0  (local image at 2 complete: bound is valid)
+? 

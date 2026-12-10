@@ -1,0 +1,38 @@
+h = x^5 + 104*x^4 + 5408*x^3 + 140608*x^2 + 1687296*x + 7311616
+disc h = [2, 32; 13, 15]
+h irreducible over Q: 1
+Galois group of h: [20, -1, 1, "F(5) = 5:4"]
+signature [1, 2]   field disc [2, 4; 13, 3]   class group []
+bnfcertify: 1
+factor degrees over Q_2:  [5]
+factor degrees over Q_13: [1, 4]
+primes above 2: [[5, 1]]   above 13: [[1, 1], [4, 1]]
+number of generators of L(S,2): 6   (class number 1)
+local images from points of C(Q_p):
+  p = 2: dimension of local classes space checked on points: image rank 2 (expected 2)
+  p = 13: dimension of local classes space checked on points: image rank 1 (expected 1)
+signs at real places of the generators: [[1], [1], [1], [1], [1], [1]]
+elements with square norm: 8 (dimension 3)
+elements passing the local tests at 2, 13 and infinity: 2  -> Selmer dimension at most 1
+nontrivial survivors (exponent vectors): [[0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 1, 1]]
+  #J(F_3) = 27   running gcd 27
+  #J(F_5) = 26   running gcd 1
+  #J(F_7) = 50   running gcd 1
+  #J(F_11) = 122   running gcd 1
+  #J(F_17) = 324   running gcd 1
+  #J(F_19) = 362   running gcd 1
+  #J(F_23) = 576   running gcd 1
+  #J(F_29) = 963   running gcd 1
+  #J(F_31) = 962   running gcd 1
+  #J(F_37) = 1370   running gcd 1
+  #J(F_41) = 1682   running gcd 1
+  #J(F_43) = 1936   running gcd 1
+  #J(F_47) = 2210   running gcd 1
+  #J(F_53) = 3393   running gcd 1
+  #J(F_59) = 3482   running gcd 1
+length of local class vectors: at 2: 7 (want 2 + 5 = 7),  at 13: 4 (want 2 + 2 = 4)
+squares have trivial local class: 1
+rank of local classes of the global generators: at 2: 6, at 13: 4
+image of D = (0,2704) - infinity is the survivor: -theta * survivor is a square in L: 1
+-theta itself a square in L: 0
+? 

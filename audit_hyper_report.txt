@@ -1,0 +1,8 @@
+## USED by FLTElem.flt_iff_hyper: 172 modules
+   areas: Batteries.Data (2), Batteries.Logic (1), FltLean.Main (3), Init.ByCases (1), Init.Classical (1), Init.Core (1), Init.Data (42), Init.GetElem (1), Init.Grind (3), Init.Omega (6), Init.Prelude (1), Init.PropLemmas (1), Init.SimpLemmas (1), Init.Tactics (1), Init.Util (1), Init.WF (1), Mathlib.Algebra (43), Mathlib.Basic (5), Mathlib.Data (28), Mathlib.Logic (3), Mathlib.Order (12), Mathlib.RingTheory (2), Mathlib.Tactic (12)
+   OUTSIDE allowlist (0): none
+   allowed prefix but flagged sub-area (0): none
+## ALL TRANSITIVE IMPORTS: 3088 modules
+   areas: Aesop (1), Aesop.BaseM (1), Aesop.Builder (9), Aesop.BuiltinRules (9), Aesop.Check (1), Aesop.Constants (1), Aesop.EMap (1), Aesop.ElabM (1), Aesop.Exception (1), Aesop.Forward (11), Aesop.Frontend (9), Aesop.Index (5), Aesop.Main (1), Aesop.Nanos (1), Aesop.Options (2), Aesop.Percent (1), Aesop.Rule (4), Aesop.RulePattern (2), Aesop.RuleSet (4), Aesop.RuleTac (12), Aesop.Saturate (1), Aesop.Script (16), Aesop.Search (10), Aesop.Stats (4), Aesop.Tracing (1), Aesop.Tree (14), Aesop.Util (9), Batteries.Classes (2), Batteries.CodeAction (6), Batteries.Control (5), Batteries.Data (18), B
+   OUTSIDE allowlist (3): Mathlib.Dynamics.FixedPoints.Basic, Mathlib.Dynamics.FixedPoints.Defs, Mathlib.NumberTheory.Padics.PadicVal.Defs
+   allowed prefix but flagged sub-area (0): none

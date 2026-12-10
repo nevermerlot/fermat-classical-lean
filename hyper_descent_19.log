@@ -1,0 +1,23 @@
+p = 19, genus 9;  theta is a root of h: 1
+signature [1, 9]   class group []
+number of factors of h over Q_2: 1, over Q_p: 1
+generators of L(S,2): 12   class number 1
+local image at 2 from points: rank 2 of 9
+local image at p from points: rank 0 of 0
+after degree 2: rank 4
+after degree 3: rank 9
+after degree 4: rank 9
+after degree 5: rank 9 of 9
+consistency: 300 further divisors keep the rank at 9 (ok)
+square-norm classes: 512;  Selmer group: 2 element(s), dimension 1  (VALID BOUND)
+gcd of #J(F_l), l < 60 good: 38
+RESULT p = 19: inconclusive
+  ***   at top-level: print("bnfcertify: ",bnfcertify(bnf))
+  ***                                      ^----------------
+  *** bnfcertify: the PARI stack overflows !
+  current stack size: 8000000 (7.629 Mbytes)
+  [hint] set 'parisizemax' to a nonzero value in your GPRC
+
+  ***   Break loop: type 'break' to go back to GP prompt
+break> 
+? ... skipping file 'hyper_descent.gp'

@@ -1,0 +1,12 @@
+  ***   Warning: new maximum stack size = 6000000000 (5722.046 Mbytes).
+=== Z[zeta_23], degree 22 ===
+bnfinit time (s): 0.059000000000000000000000000000000000000
+class group structure: [3]   class number h = 3   p divides h: 0
+p does not divide h. For any ideal A with A^p principal: the class of A has order dividing gcd(p, h) = 1, so A is principal and its generator beta gives alpha = unit * beta^p.
+Check on the class-group generators: orders [3]; p-th powers of generator classes:
+  generator 1: class of gen^p = [2] (nonzero => gen^p is not principal)
+RESULT p = 23: no counterexample exists (subject to the class group being correct).
+? 
+real	0m0.152s
+user	0m0.000s
+sys	0m0.031s

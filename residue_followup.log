@@ -1,0 +1,6 @@
+p=11 modulus x+y, class [11 | x], x <= 700: 2434 samples, 200 residues = 0.0822 (chance 0.0909); first residues [(132, -43, 89), (176, 155, 331), (209, -10, 199), (209, 189, 199), (231, -32, 199)]
+p=11 modulus x+y, class [11 | y], x <= 700: 2427 samples, 269 residues = 0.1108 (chance 0.0909); first residues [(12, 11, 23), (34, -11, 23), (35, 11, 23), (56, 11, 67), (57, -11, 23)]
+p=11 modulus x+y, class [11 does not divide xy(x+y)], x <= 400: 6561 samples, 569 residues = 0.0867 (chance 0.0909); first residues [(35, -12, 23), (35, 34, 23), (46, 43, 89), (51, 16, 67), (51, 38, 89)]
+p=7 modulus x+y, class [7 | x], x <= 700: 5318 samples, 757 residues = 0.1423 (chance 0.1429); first residues [(42, 1, 43), (49, -6, 43), (49, 37, 43), (84, -55, 29), (84, 61, 29)]
+p=5 modulus x+y, class [5 | x], x <= 700: 13991 samples, 2683 residues = 0.1918 (chance 0.2000); first residues [(25, 6, 31), (30, 1, 31), (45, -4, 41), (45, 37, 41), (50, -39, 11)]
+barrier p=3: (x,y)=(18,-1), C = 343 = 7^3; C is a cubic residue modulo every prime q = 1 mod 3 not dividing 7 (it is a cube).
