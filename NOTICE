@@ -1,4 +1,5 @@
-Fermat's Last Theorem by elementary methods, checked in Lean 4
+fermat-classical-lean
+Classical results on Fermat's equation, checked in Lean 4
 Copyright 2026 the repository owner
 
 Licensed under the Apache License, Version 2.0 (see LICENSE).

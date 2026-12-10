@@ -1,10 +1,8 @@
-# Fermat's Last Theorem by elementary methods, checked in Lean 4
+# fermat-classical-lean: this repository contains no proof of Fermat's Last Theorem
 
-A record of an attempt to find an elementary (Fermat-era) proof of Fermat's Last Theorem,
-with every claimed result checked by the Lean 4 kernel.
-
-**Fermat's Last Theorem is not proved here.** Read the four points below before anything
-else.
+It is a record of an attempt to find an elementary (Fermat-era) proof, which did not
+succeed. What it does contain is classical results on Fermat's equation, each checked by
+the Lean 4 kernel. Read the four points below before anything else.
 
 ## 1. Nothing here is new mathematics
 
